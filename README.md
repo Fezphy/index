@@ -1,2 +1,2 @@
 # mojastrona
-nazwa mówi
+Strona testowa
