@@ -1,2 +1,2 @@
 # mojastrona
-Strona testowa
+Strona informacyjna.
