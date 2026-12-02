@@ -4,7 +4,9 @@ body{
     color: #402060;
 }
 hr{
-    color: #FF5C00;
+    border-style: dashed double;
+    border-width: 4px;
+    color: #AA11FF;
 }
 nav{
     font-size: 24px;
