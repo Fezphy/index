@@ -1,16 +1,29 @@
 body{
     font-size: 32px;
-    background: #302060;
+    background: linear-gradient(0deg, #302060, #6010C0);
     color: #6010C0;
+    cursor: url("cursor.png") 32 22, auto;
 }
 hr{
     border-style: dashed;
     border-width: 4px;
+    outline: 1px solid #6020A0;
     color: #6020A0;
+}
+marquee{
+    font-style: oblique 30deg;
 }
 nav{
     font-size: 24px;
     text-align: right;
+}
+a{
+    cursor: url("cursor.png") 32 22, pointer;
+    color: #000000;
+    text-decoration: none;
+}
+a:hover{
+    color: #FFFFFF;
 }
 p{
     font-size: 32px;
@@ -18,9 +31,13 @@ p{
     padding: 16px;
     margin: 8px;
 }
+header{
+    background: none;
+}
 h1{
     font-size: 64px;
     text-align: center;
+    font-weight: normal;
 }
 h2{
     font-size: 48px;
@@ -45,4 +62,5 @@ h6{
 footer{
     font-size: 64px;
     text-align: center;
+    background: none;
 }
